@@ -18,7 +18,7 @@ Flour 1000 g high-protein, sugar 120 g, salt 15 g, instant yeast 10 g, eggs 2 (1
 2. Add butter; knead 8 min until elastic and paper-thin when stretched.
 3. Cover; proof 60-90 min at 27-30 C until doubled.
 4. Roll 1.5 cm thick; cut 8 cm rings with 3 cm holes. Proof 30-45 min until puffy; a light poke springs back slowly.
-5. Fry at 175 C, 60-90 sec per side, until deep golden. Drain on a wire rack.
+5. Fry 3-4 at a time at 175 C, 60-90 sec per side, until deep golden. Drain on a wire rack.
 Glaze A - vanilla: 150 g icing sugar, 3 tbsp milk, 1 tsp vanilla; dip warm donuts.
 Glaze B - chocolate: 120 g dark chocolate + 40 g butter, melted; dip and sprinkle.
 Tips: 1) Hold oil at 175 C: cooler oil soaks in grease, hotter oil burns the outside and leaves raw centers. 2) Never rush proofing: under-proofed donuts stay dense and heavy. 3) Eat the same day; store airtight with a paper towel to stay soft.
